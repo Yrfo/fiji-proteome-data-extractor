@@ -6,13 +6,14 @@
  * 
  * Author: Andrei Liakhavets, 11.06.2020
  * 
- * Version: v0.4 (demo)
+ * Version: v0.5 (demo)
  * 
  * Changes:
  * 12.06.2020 - Code generalized and added config for ARY020
  * 14.06.2020 - Converted to Tool set. Added function to auto adjust spot locations to the local maximum
  * 05.08.2020 - Added ARY007. Simplified logic for scheme definition. Now it works as relative numbers with automatic calculation to old %
  * 31.08.2022 - Added ARY022B (same scheme as ARY028). Small corrections in text
+ * 26.05.2023 - Added ARY009
  * 
  * How to use:
  * 1. If you have admin rights on your PC to modify folder with Fiji:
@@ -37,21 +38,21 @@
 // DISTANCES_WITHIN_ROW_<suffix>  		- distances between columns within a row in relative value. E.g. [1,2,1] will mean in % of full column size [25%,50%,25%]
 
 // Membrane ARY028  - "Mouse XL Cytokine Array Kit"
-var MEMBRANE_NAME_01 = "ARY028  [24x10] Mouse XL Cytokine Array Kit";
+var MEMBRANE_NAME_01 = "ARY028   [24x10] Mouse XL Cytokine Array Kit";
 var NUMBER_OF_COLUMNS_01 = 24
 var NUMBER_OF_ROWS_01 = 10
 var DISTANCES_WITHIN_COLUMN_01 = newArray(1,1, 1.5, 1,1,1, 1.5, 1,1); // old in % (10,10, 15, 10,10,10, 15, 10,10); 
 var DISTANCES_WITHIN_ROW_01 = newArray(4,4,4, 5.2, 4,4,4, 5.8, 4,4,4, 5.8, 4,4,4, 5.8, 4,4,4, 5.4, 4,4,4); 
 
 // Membrane ARY020  - "Mouse Chemokine Array Kit"
-var MEMBRANE_NAME_02 = "ARY020  [20x 6] Mouse Chemokine Array Kit";
+var MEMBRANE_NAME_02 = "ARY020   [20x  6] Mouse Chemokine Array Kit";
 var NUMBER_OF_COLUMNS_02 = 20
 var NUMBER_OF_ROWS_02 = 6
 var DISTANCES_WITHIN_COLUMN_02 = newArray(25.7, 16.5,16.5,16.5, 24.8); 
 var DISTANCES_WITHIN_ROW_02 = newArray(4.7,  7.1,  4.5,4.5,4.5,  7.6,  4.5,4.5,4.5,  7.3,  4.5,4.5,4.5,  7.4,   4.5,4.5,4.5,  7.4,  4.5); 
 
 // Membrane ARY007  - "Human Angiogenesis Array Kit"
-var MEMBRANE_NAME_03 = "ARY007  [24x 6] Human Angiogenesis Array Kit";
+var MEMBRANE_NAME_03 = "ARY007   [24x  6] Human Angiogenesis Array Kit";
 var NUMBER_OF_COLUMNS_03 = 24
 var NUMBER_OF_ROWS_03 = 6
 var DISTANCES_WITHIN_COLUMN_03 = newArray(1.5, 1,1,1, 1.5); 
@@ -64,8 +65,19 @@ var NUMBER_OF_ROWS_04 = 10
 var DISTANCES_WITHIN_COLUMN_04 = newArray(1,1, 1.5, 1,1,1, 1.5, 1,1);
 var DISTANCES_WITHIN_ROW_04 = newArray(4,4,4, 5.2, 4,4,4, 5.8, 4,4,4, 5.8, 4,4,4, 5.8, 4,4,4, 5.4, 4,4,4); 
 
+// Membrane ARY009 - "Human Apoptosis Array Kit"
+var MEMBRANE_NAME_05 = "ARY009   [24x  5] Human Apoptosis Array Kit";
+var NUMBER_OF_COLUMNS_05 = 24
+var NUMBER_OF_ROWS_05 = 5
+var DISTANCES_WITHIN_COLUMN_05 = newArray(1.4, 0.9, 0.8, 2.4); 
+var DISTANCES_WITHIN_ROW_05 = newArray(4,4,4, 5.2, 4,4,4, 5.9, 4,4,4, 5.8, 4,4,4, 5.7, 4,4,4, 5.4, 4,4,4); 
+
 // Array of selection
-var MEMBRANE_TYPES = newArray(MEMBRANE_NAME_01, MEMBRANE_NAME_02, MEMBRANE_NAME_03, MEMBRANE_NAME_04);
+var MEMBRANE_TYPES = newArray(	MEMBRANE_NAME_01, 
+								MEMBRANE_NAME_02, 
+								MEMBRANE_NAME_03, 
+								MEMBRANE_NAME_04, 
+								MEMBRANE_NAME_05);
 function select_constants(selected_name){
 	if (selected_name == MEMBRANE_NAME_01){
 		NUMBER_OF_COLUMNS_SEL 		= NUMBER_OF_COLUMNS_01;
@@ -93,6 +105,13 @@ function select_constants(selected_name){
 		NUMBER_OF_ROWS_SEL 			= NUMBER_OF_ROWS_04;
 		DISTANCES_WITHIN_COLUMN_SEL = DISTANCES_WITHIN_COLUMN_04;
 		DISTANCES_WITHIN_ROW_SEL 	= DISTANCES_WITHIN_ROW_04;
+		return;
+	} 
+	if (selected_name == MEMBRANE_NAME_05){
+		NUMBER_OF_COLUMNS_SEL 		= NUMBER_OF_COLUMNS_05;
+		NUMBER_OF_ROWS_SEL 			= NUMBER_OF_ROWS_05;
+		DISTANCES_WITHIN_COLUMN_SEL = DISTANCES_WITHIN_COLUMN_05;
+		DISTANCES_WITHIN_ROW_SEL 	= DISTANCES_WITHIN_ROW_05;
 		return;
 	} 
 }
