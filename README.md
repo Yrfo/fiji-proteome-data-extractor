@@ -9,13 +9,14 @@ Fiji macro to extract data from bio-techne's proteome profiler.
  * 
  * Author: Andrei Liakhavets, 11.06.2020
  * 
- * Version: v0.4 (demo)
+ * Version: v0.5 (demo)
  * 
  * Changes:
  * 12.06.2020 - Code generalized and added config for ARY020
  * 14.06.2020 - Converted to Tool set. Added function to auto adjust spot locations to the local maximum
  * 05.08.2020 - Added ARY007. Simplified logic for scheme definition. Now it works as relative numbers with automatic calculation to old %
  * 31.08.2022 - Added ARY022B (same scheme as ARY028). Small corrections in text
+ * 26.05.2023 - Added ARY009
  * 
  * How to use:
  * 1. If you have admin rights on your PC to modify folder with Fiji:
