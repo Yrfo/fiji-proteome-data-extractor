@@ -189,7 +189,7 @@ macro "Set process properties Action Tool - C037T4d14S" {
   select_constants(MEMBRANE_NAME_SEL);
 }
 
-macro "Process auto-location Action Tool - C037T4d14P" {
+macro "Process auto location Action Tool - C037T4d14P" {
 	// preset
 	max_column_number = NUMBER_OF_COLUMNS_SEL - 1;
 	max_row_number = NUMBER_OF_ROWS_SEL - 1;
