@@ -20,11 +20,11 @@
  * ## Macro instalation
  * 
  * ### 1st with admin rights for Fiji folder
- * Put the macro file to folder `..\Fiji.app\macros\toolsets` in the Fiji app directory.
- * In running Fiji the macro toolset can be selected at any time via **More Tools** (button `>>` on the main UI) -> 'Proteome Profiler Array Kit Tools'.
+ * Place the macro file into the folder `..\Fiji.app\macros\toolsets` in the Fiji app directory.  
+ * In running Fiji, select the macro toolset at any time via **More Tools** (button `>>` on the main UI) -> 'Proteome Profiler Array Kit Tools'.
  * 
  * ### 2nd no needed admin rights for Fiji folder
- * You can install (and select at the same time) marco tool set in running Fiji via menu **Plugins->Macros->Install..** then select the macro file.
+ * In running Fiji, select the macro toolset via menu **Plugins->Macros->Install..** then select the macro file.
  *  
  * ## Array kit picture preparation
  * 
@@ -91,7 +91,7 @@ var DISTANCES_WITHIN_COLUMN_05 = newArray(1.4, 0.9, 0.8, 2.4);
 var DISTANCES_WITHIN_ROW_05 = newArray(4,4,4, 5.2, 4,4,4, 5.9, 4,4,4, 5.8, 4,4,4, 5.7, 4,4,4, 5.4, 4,4,4);
 
 // Membrane ARY031 - "Mouse Apoptosis Array Kit"
-var MEMBRANE_NAME_06 = "ARY031   [8x  7] Mouse Apoptosis Array Kit";
+var MEMBRANE_NAME_06 = "ARY031   [8 x  7] Mouse Apoptosis Array Kit";
 var NUMBER_OF_COLUMNS_06 = 8
 var NUMBER_OF_ROWS_06 = 7
 var DISTANCES_WITHIN_COLUMN_06 = newArray(1, 1.9, 1.1,1.1,1.1, 1.7); 
@@ -220,7 +220,7 @@ macro "Process auto location Action Tool - C037T4d14P" {
 	paintScheme(schemePoints);
 }
 
-macro "Adjust to Local Maxima Action Tool - C037T4d14A" {
+macro "Adjust to local maxima Action Tool - C037T4d14A" {
 	n = roiManager("count");
 	indexes = newArray(n);
 
