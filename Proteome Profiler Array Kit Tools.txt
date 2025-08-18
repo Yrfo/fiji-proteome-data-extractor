@@ -14,6 +14,7 @@
  * 05.08.2020 - Added ARY007. Simplified logic for scheme definition. Now it works as relative numbers with automatic calculation to old %
  * 31.08.2022 - Added ARY022B (same scheme as ARY028). Small corrections in text
  * 26.05.2023 - Added ARY009
+ * 11.08.2025 - Added ARY031. Public repo in github. Improvements of text&help
  * 
  * How to use:
  * 1. If you have admin rights on your PC to modify folder with Fiji:
@@ -70,14 +71,23 @@ var MEMBRANE_NAME_05 = "ARY009   [24x  5] Human Apoptosis Array Kit";
 var NUMBER_OF_COLUMNS_05 = 24
 var NUMBER_OF_ROWS_05 = 5
 var DISTANCES_WITHIN_COLUMN_05 = newArray(1.4, 0.9, 0.8, 2.4); 
-var DISTANCES_WITHIN_ROW_05 = newArray(4,4,4, 5.2, 4,4,4, 5.9, 4,4,4, 5.8, 4,4,4, 5.7, 4,4,4, 5.4, 4,4,4); 
+var DISTANCES_WITHIN_ROW_05 = newArray(4,4,4, 5.2, 4,4,4, 5.9, 4,4,4, 5.8, 4,4,4, 5.7, 4,4,4, 5.4, 4,4,4);
+
+// Membrane ARY031 - "Mouse Apoptosis Array Kit"
+var MEMBRANE_NAME_06 = "ARY031   [8x  7] Mouse Apoptosis Array Kit";
+var NUMBER_OF_COLUMNS_06 = 8
+var NUMBER_OF_ROWS_06 = 7
+var DISTANCES_WITHIN_COLUMN_06 = newArray(1, 1.9, 1.1,1.1,1.1, 1.7); 
+var DISTANCES_WITHIN_ROW_06 = newArray(1.1, 1.8, 1.15,1.15,1.15, 1.6, 1.1); 
 
 // Array of selection
 var MEMBRANE_TYPES = newArray(	MEMBRANE_NAME_01, 
 								MEMBRANE_NAME_02, 
 								MEMBRANE_NAME_03, 
 								MEMBRANE_NAME_04, 
-								MEMBRANE_NAME_05);
+								MEMBRANE_NAME_05, 
+								MEMBRANE_NAME_06);
+								
 function select_constants(selected_name){
 	if (selected_name == MEMBRANE_NAME_01){
 		NUMBER_OF_COLUMNS_SEL 		= NUMBER_OF_COLUMNS_01;
@@ -114,6 +124,13 @@ function select_constants(selected_name){
 		DISTANCES_WITHIN_ROW_SEL 	= DISTANCES_WITHIN_ROW_05;
 		return;
 	} 
+	if (selected_name == MEMBRANE_NAME_06){
+		NUMBER_OF_COLUMNS_SEL 		= NUMBER_OF_COLUMNS_06;
+		NUMBER_OF_ROWS_SEL 			= NUMBER_OF_ROWS_06;
+		DISTANCES_WITHIN_COLUMN_SEL = DISTANCES_WITHIN_COLUMN_06;
+		DISTANCES_WITHIN_ROW_SEL 	= DISTANCES_WITHIN_ROW_06;
+		return;
+	}  
 }
 
 /**
