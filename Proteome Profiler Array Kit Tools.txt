@@ -91,7 +91,7 @@ var DISTANCES_WITHIN_COLUMN_05 = newArray(1.4, 0.9, 0.8, 2.4);
 var DISTANCES_WITHIN_ROW_05 = newArray(4,4,4, 5.2, 4,4,4, 5.9, 4,4,4, 5.8, 4,4,4, 5.7, 4,4,4, 5.4, 4,4,4);
 
 // Membrane ARY031 - "Mouse Apoptosis Array Kit"
-var MEMBRANE_NAME_06 = "ARY031   [8 x  7] Mouse Apoptosis Array Kit";
+var MEMBRANE_NAME_06 = "ARY031   [8  x  7] Mouse Apoptosis Array Kit";
 var NUMBER_OF_COLUMNS_06 = 8
 var NUMBER_OF_ROWS_06 = 7
 var DISTANCES_WITHIN_COLUMN_06 = newArray(1, 1.9, 1.1,1.1,1.1, 1.7); 
