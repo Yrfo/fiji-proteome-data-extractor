@@ -19,11 +19,11 @@ Macro file is `Proteome Profiler Array Kit Tools.txt`.
 ## Macro instalation
 
 ### 1st with admin rights for Fiji folder
-Put the macro file to folder `..\Fiji.app\macros\toolsets` in the Fiji app directory.
-In running Fiji the macro toolset can be selected at any time via **More Tools** (button `>>` on the main UI) -> 'Proteome Profiler Array Kit Tools'.
+Place the macro file into the folder `..\Fiji.app\macros\toolsets` in the Fiji app directory.  
+In running Fiji, select the macro toolset at any time via **More Tools** (button `>>` on the main UI) -> 'Proteome Profiler Array Kit Tools'.
 
 ### 2nd no needed admin rights for Fiji folder
-You can install (and select at the same time) marco tool set in running Fiji via menu **Plugins->Macros->Install..** then select the macro file.
+In running Fiji, select the macro toolset via menu **Plugins->Macros->Install..** then select the macro file.
  
 ## Array kit picture preparation
 
