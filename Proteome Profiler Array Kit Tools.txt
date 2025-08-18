@@ -17,7 +17,7 @@
  * Macro file is `Proteome Profiler Array Kit Tools.txt`.
  * 
  * # How to use
- * ## Macro instalation
+ * ## Macro installation
  * 
  * ### 1st with admin rights for Fiji folder
  * Place the macro file into the folder `..\Fiji.app\macros\toolsets` in the Fiji app directory.  
@@ -28,22 +28,22 @@
  *  
  * ## Array kit picture preparation
  * 
- * Macro processes analyze one membrane at a time and tolerates minor rotation errors, which are corrected automatically. 
+ * The macro analyzes one membrane at a time and tolerates minor rotation errors, which are corrected automatically. 
  * 
  * There are few prerequisites:
- * 1. image must contain only result membrane points on white background - **no any extra data, or thimarks** (e.g. no membrane ID text).
- * 2. image should be rotated/fliped so that 'Negative Control' (corner without balck points) must be in the bottom-right corner, though exact 90° rotation is not requried
+ * 1. the image must contain only result membrane points on white background - **no any extra data, or marks** (e.g. no membrane ID text).
+ * 2. the image should be rotated/flipped so that 'Negative Control' (corner without black points) must be in the bottom-right corner, though exact 90° rotation is not required
  * 
  * ## Data extraction
  * 
- * The macro addes 3 buttons on the main UI 'S', 'P' and 'A':
+ * The macro adds 3 buttons on the main UI 'S', 'P' and 'A':
  * 1. S - Set process properties
  * 2. P - Process auto-location
- * 3. A - Adjust to Local Maxima
+ * 3. A - Adjust to local maxima
  * 
- * Use 'S' to select array kit do you want to analyze and the radius of ROI circles for data collection.
+ * Use 'S' to select which array kit you want to analyze and the radius of ROI circles for data collection.
  * Use 'P' to auto-locate ROI circles based on the array kit layout. It automatically considers some angle errors.
- * Use 'A' to refine position of ROI circles by shifting them to local maxima. 
+ * Use 'A' to refine the position of ROI circles by shifting them to local maxima. 
  */
 
 // Constants to maintain
@@ -189,7 +189,7 @@ macro "Set process properties Action Tool - C037T4d14S" {
   select_constants(MEMBRANE_NAME_SEL);
 }
 
-macro "Process auto location Action Tool - C037T4d14P" {
+macro "Process auto-location Action Tool - C037T4d14P" {
 	// preset
 	max_column_number = NUMBER_OF_COLUMNS_SEL - 1;
 	max_row_number = NUMBER_OF_ROWS_SEL - 1;
